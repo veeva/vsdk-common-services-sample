@@ -151,7 +151,7 @@ public class VsdkProductApplicationUpdateJob implements Job {
                                 int errPosition = error.getInputPosition();
                                 String name = records.get(errPosition).getValue("name__v", ValueType.STRING);
                                 throw new RollbackException("OPERATION_NOT_ALLOWED", "Unable to create: " + name +
-                                        "because of " + errMsg);
+                                        " because of " + errMsg);
                             });
                         })
                         .execute();
@@ -169,7 +169,7 @@ public class VsdkProductApplicationUpdateJob implements Job {
                             int errPosition = error.getInputPosition();
                             String name = records.get(errPosition).getValue("name__v", ValueType.STRING);
                             throw new RollbackException("OPERATION_NOT_ALLOWED", "Unable to create: " + name +
-                                    "because of " + errMsg);
+                                    " because of " + errMsg);
                         });
                     })
                     .execute();
