@@ -58,7 +58,7 @@ public class VsdkProductApplicationServiceImpl implements VsdkProductApplication
                                 int errPosition = error.getInputPosition();
                                 String name = recordList.get(errPosition).getValue("name__v", ValueType.STRING);
                                 throw new RollbackException("OPERATION_NOT_ALLOWED", "Unable to create: " + name +
-                                        "because of " + errMsg);
+                                        " because of " + errMsg);
                             });
                         })
                         .execute();
@@ -77,7 +77,7 @@ public class VsdkProductApplicationServiceImpl implements VsdkProductApplication
                             int errPosition = error.getInputPosition();
                             String name = recordList.get(errPosition).getValue("name__v", ValueType.STRING);
                             throw new RollbackException("OPERATION_NOT_ALLOWED", "Unable to create: " + name +
-                                    "because of " + errMsg);
+                                    " because of " + errMsg);
                         });
                     })
                     .execute();
